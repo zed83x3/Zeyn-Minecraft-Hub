@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Inter:wght@400;600&display=swap');
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:#10140f;color:#e8ece4;font:16px/1.5 Inter,sans-serif}
+body:before{content:"";display:block;height:20px;background:repeating-linear-gradient(90deg,#4f8a32 0 20px,#3f7328 20px 40px,#5c9b3b 40px 60px);border-bottom:8px solid #5a3d28}
+main{max-width:920px;margin:auto;padding:24px 16px}
+h1,h2,h3,button,.btn{font-family:'Pixelify Sans',monospace}h1{font-size:2rem;line-height:1.15}
+.center{text-align:center;max-width:460px;margin:auto}
+.box,.card,dialog{background:#33372f;border:3px solid #000;box-shadow:inset 3px 3px #5b6055,inset -3px -3px #1d201a;padding:16px}
+button,.btn{display:inline-block;background:#3f7a28;color:#fff;border:3px solid #000;box-shadow:inset 3px 3px #72b84d,inset -3px -3px #24491a;padding:10px 18px;font-size:1.05rem;cursor:pointer;text-decoration:none;margin:4px 2px}
+button:active,.btn:active{transform:translateY(2px)}:focus-visible{outline:3px solid #ffe36e}
+.stone{background:#666b62;box-shadow:inset 3px 3px #959b90,inset -3px -3px #3b3f38}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.card{cursor:pointer;margin:0;text-align:left;font-size:1rem;color:inherit}
+img{width:100%;aspect-ratio:1;object-fit:cover;display:block;image-rendering:auto}
+.label{background:#e0b83a;color:#111;padding:0 6px;font-size:.8rem}
+input,textarea,select{width:100%;padding:10px;margin:4px 0 12px;background:#10140f;color:#fff;border:2px solid #777d72;font:inherit}
+dialog{color:inherit;width:min(92vw,440px)}dialog::backdrop{background:#000c}pre{white-space:pre-wrap;font:inherit}
+.row{display:flex;gap:6px;align-items:center;flex-wrap:wrap;border-bottom:1px solid #555;padding:6px 0}.row span{flex:1}
