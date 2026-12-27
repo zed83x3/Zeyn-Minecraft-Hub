@@ -5,4 +5,4 @@ compatibility_date = "2025-09-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "zeyn-hub"
-database_id = "ILAGAY_ANG_DATABASE_ID"
+database_id = "ded982c8-df45-486b-8494-622e8d031f0e"
