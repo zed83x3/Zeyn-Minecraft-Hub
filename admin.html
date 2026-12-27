@@ -1,8 +1,0 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/style.css"><title>Admin</title>
-<main>
-<form id="login" class="box center"><h1>Admin login</h1><input name="password" type="password" placeholder="Password" required><input name="code" inputmode="numeric" placeholder="6-digit authenticator code" required><button>Log in</button></form>
-<div id="panel" hidden><button class="stone" id="out">Log out</button>
-<h2>Website</h2><form id="settings" class="box">Title<input name="title">Description<textarea name="description"></textarea>TikTok username<input name="username">TikTok profile URL<input name="profile" type="url"><button>Save website</button></form>
-<h2>Categories</h2><form id="categories" class="box"><input name="id" type="hidden">Name<input name="name" required>Inside (for a subcategory)<select name="parent_id"></select><button>Save category</button><button type="reset" class="stone">Clear</button></form><div id="catrows"></div>
-<h2>Downloads</h2><form id="entries" class="box"><input name="id" type="hidden">Name<input name="name" required>Description<textarea name="description" rows="4"></textarea>Category<select name="category_id"></select>Download link<input name="url" type="url" required>Update info<input name="update_info">Label (New, Updated…)<input name="label">Thumbnail<input id="file" type="file" accept="image/*"><input name="image" type="hidden"><button>Save download</button><button type="reset" class="stone">Clear</button></form><div id="entryrows"></div>
-</div></main><script src="/admin.js"></script>
